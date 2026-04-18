@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample dance notation &middot; 8-count template &middot; Y8 Tech</title>
+<meta name="description" content="A sample dance notation template exemplar for the Y8 Technology So You Think You Can Dance unit.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="../index.html" class="site-brand"><span class="emoji">&#129302;</span>Y8 Tech &middot; So You Think You Can Dance</a>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../term2.html">Term 2</a>
+      <a href="../assessment.html">Assessment</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span class="sep">&rsaquo;</span>
+  <a href="../term2.html">Term 2</a><span class="sep">&rsaquo;</span>
+  <span>Exemplar &middot; Dance notation</span>
+</nav>
+
+<main class="container">
+  <div class="callout info">
+    <strong>This is an exemplar.</strong> Use it as a template for your group&rsquo;s 8-count planning in Lessons 11 and 12. The table shows <em>what</em> the robot does on each count; the code block shows the <em>code</em> that implements it.
+  </div>
+
+  <h1>Dance notation &mdash; 8-count template</h1>
+  <p>Dancers and choreographers plan routines in <strong>8-counts</strong> &mdash; eight beats of music at a time. Each count gets one action. For a 2-minute routine at 120 BPM that&rsquo;s about <strong>30 eight-counts</strong> in total.</p>
+
+  <h2>How to count 8s</h2>
+  <p>With your chosen song playing, tap along. Every 8 taps is one 8-count. When the chorus kicks in, the feel usually changes &mdash; that&rsquo;s a natural 8-count boundary. Most pop songs in Australia are 4/4 time at 100&ndash;130 BPM.</p>
+
+  <div class="count-grid">
+    <div class="count-cell accent">1</div>
+    <div class="count-cell">2</div>
+    <div class="count-cell">3</div>
+    <div class="count-cell">4</div>
+    <div class="count-cell accent">5</div>
+    <div class="count-cell">6</div>
+    <div class="count-cell">7</div>
+    <div class="count-cell">8</div>
+  </div>
+  <p class="meta">Counts 1 and 5 are usually the <strong>strong beats</strong> &mdash; that&rsquo;s where the big moves (spins, jumps, direction changes) go.</p>
+
+  <h2>Sample 8-count &mdash; opening phrase</h2>
+  <p>This is the notation for a sample opening 8-count: robot steps forward, spins, glides right, and stops on the beat.</p>
+
+  <table class="notation-table">
+    <thead>
+      <tr>
+        <th>Count</th>
+        <th>Action</th>
+        <th>Duration</th>
+        <th>Robot</th>
+        <th>Code hint</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="count">1</td>
+        <td class="action">Step forward</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(FORWARD, 5, 10)</code></td>
+      </tr>
+      <tr>
+        <td class="count">2</td>
+        <td class="action">Pause</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.TimeWait(500, ...)</code></td>
+      </tr>
+      <tr>
+        <td class="count">3</td>
+        <td class="action">Spin right 180&deg;</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(SPIN_RIGHT, 8, 180)</code></td>
+      </tr>
+      <tr>
+        <td class="count">4</td>
+        <td class="action">Spin left 180&deg;</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(SPIN_LEFT, 8, 180)</code></td>
+      </tr>
+      <tr>
+        <td class="count">5</td>
+        <td class="action">Glide right</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(RIGHT, 4, 10)</code></td>
+      </tr>
+      <tr>
+        <td class="count">6</td>
+        <td class="action">Glide left</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(LEFT, 4, 10)</code></td>
+      </tr>
+      <tr>
+        <td class="count">7</td>
+        <td class="action">Back up</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.Drive(BACKWARD, 5, 10)</code></td>
+      </tr>
+      <tr>
+        <td class="count">8</td>
+        <td class="action">Beep + hold</td>
+        <td>0.5 s</td>
+        <td>R1</td>
+        <td><code>Ed.PlayTone(NOTE_A_5, ...)</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Blank template for your group</h2>
+  <p>Copy this table into your design doc (Google Docs / Word) and fill one row per count. You will need about <strong>30 rows</strong> for a 2-minute routine at 120 BPM.</p>
+
+  <table class="notation-table">
+    <thead>
+      <tr>
+        <th>Count</th>
+        <th>Action</th>
+        <th>Duration</th>
+        <th>Robot</th>
+        <th>Code hint</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="count">1</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">2</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">3</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">4</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">5</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">6</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">7</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="count">8</td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Sample 8-count translated to code</h2>
+  <p>Here is the same sample 8-count above, written as an EdPy function. Notice how each row in the notation becomes one line of code with a comment that references the count.</p>
+
+  <pre class="code-block"><span class="com"># --- opening_count: first 8-count of the routine ---</span>
+<span class="kw">def</span> <span class="fn">opening_count</span>():
+    Ed.Drive(Ed.FORWARD, <span class="num">5</span>, <span class="num">10</span>)           <span class="com"># count 1: step forward</span>
+    Ed.TimeWait(<span class="num">500</span>, Ed.TIME_MILLISECONDS) <span class="com"># count 2: pause</span>
+    Ed.Drive(Ed.SPIN_RIGHT, <span class="num">8</span>, <span class="num">180</span>)       <span class="com"># count 3: spin right</span>
+    Ed.Drive(Ed.SPIN_LEFT, <span class="num">8</span>, <span class="num">180</span>)        <span class="com"># count 4: spin back</span>
+    Ed.Drive(Ed.RIGHT, <span class="num">4</span>, <span class="num">10</span>)             <span class="com"># count 5: glide right</span>
+    Ed.Drive(Ed.LEFT, <span class="num">4</span>, <span class="num">10</span>)              <span class="com"># count 6: glide left</span>
+    Ed.Drive(Ed.BACKWARD, <span class="num">5</span>, <span class="num">10</span>)          <span class="com"># count 7: back up</span>
+    Ed.PlayTone(Ed.NOTE_A_5, Ed.NOTE_SIXTEENTH) <span class="com"># count 8: beep</span></pre>
+
+  <h2>Tips that will save you hours</h2>
+  <ul>
+    <li><strong>Prototype one 8-count first</strong> &mdash; don&rsquo;t notate all 30 counts before you have tested any of them. You will adjust timings once you see the robot on the floor.</li>
+    <li><strong>Use functions for re-used phrases</strong> &mdash; your chorus probably repeats. Define it once (<code>def chorus():</code>) and call it each time the chorus plays.</li>
+    <li><strong>Timing drift is normal</strong> &mdash; after 2 minutes even tiny timing errors add up. Re-sync at the start of each chorus or verse.</li>
+    <li><strong>Strong beats = big moves</strong> &mdash; put the spin on the 1 or the 5, not on the 3 or 7.</li>
+    <li><strong>Label every count in a comment</strong> &mdash; <code># count 3</code> &mdash; so you can find the bug fast when timing is off.</li>
+  </ul>
+
+  <div class="callout warn">
+    <strong>For your folio:</strong> your group submits a <strong>complete notation table</strong> (all 30 counts for a 2-minute routine) as part of the design doc in Lesson 17. Start filling it in as you build your routine &mdash; do not leave it until the last week.
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>Year 8 Technology &middot; Term 2 2026 &middot; So You Think You Can Dance</strong></p>
+  <p>Arthur Phillip High School &middot; Ms Yunshu Gao</p>
+  <p>Aligned to <a href="https://educationstandards.nsw.edu.au/wps/portal/nesa/k-10/learning-areas/technologies/technology-mandatory-7-8-2023" target="_blank" rel="noopener">NSW NESA Technology Mandatory 7-8 Syllabus (2023)</a></p>
+</footer>
+</body>
+</html>

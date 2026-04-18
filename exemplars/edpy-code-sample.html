@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample EdPy program &middot; Square path &middot; Y8 Tech</title>
+<meta name="description" content="A sample annotated EdPy program exemplar for the Y8 Technology So You Think You Can Dance unit.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="../index.html" class="site-brand"><span class="emoji">&#129302;</span>Y8 Tech &middot; So You Think You Can Dance</a>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../term2.html">Term 2</a>
+      <a href="../assessment.html">Assessment</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span class="sep">&rsaquo;</span>
+  <a href="../term2.html">Term 2</a><span class="sep">&rsaquo;</span>
+  <span>Exemplar &middot; EdPy code sample</span>
+</nav>
+
+<main class="container">
+  <div class="callout info">
+    <strong>This is an exemplar.</strong> This is a complete, annotated EdPy program that drives Edison in a square path, then beeps. Use it as the structure for your own movement programs in Lessons 8, 12, and 15.
+  </div>
+
+  <h1>EdPy program &mdash; Edison drives a square</h1>
+  <p>This program uses only the basics: <code>import Ed</code>, <code>Ed.Drive()</code>, <code>Ed.PlayTone()</code>, and a <code>for</code> loop. Exactly what we cover in Phase 2.</p>
+
+  <article class="code-exemplar">
+
+    <h2>The full program</h2>
+    <pre class="code-block"><span class="com"># square_dance.py</span>
+<span class="com"># Edison drives a 20 cm square, then beeps a finish note.</span>
+<span class="com"># Author: sample exemplar, Ms Gao, Y8 Tech 2026</span>
+
+<span class="kw">import</span> Ed
+
+Ed.EdisonVersion = Ed.V2
+Ed.DistanceUnits = Ed.CM
+Ed.Tempo = Ed.TEMPO_MEDIUM
+
+<span class="com"># --- function: one_side ---</span>
+<span class="com"># Drives forward 20cm, then turns 90 degrees right.</span>
+<span class="kw">def</span> <span class="fn">one_side</span>():
+    Ed.Drive(Ed.FORWARD, <span class="num">5</span>, <span class="num">20</span>)
+    Ed.Drive(Ed.SPIN_RIGHT, <span class="num">5</span>, <span class="num">90</span>)
+
+<span class="com"># --- main program ---</span>
+<span class="kw">for</span> i <span class="kw">in</span> range(<span class="num">4</span>):
+    <span class="fn">one_side</span>()
+
+<span class="com"># Finish with a single long beep</span>
+Ed.PlayTone(Ed.NOTE_A_5, Ed.NOTE_SIXTEENTH)
+Ed.TimeWait(<span class="num">500</span>, Ed.TIME_MILLISECONDS)</pre>
+
+    <h2>Annotated walk-through</h2>
+
+    <div class="annot">
+      <pre class="code-block"><span class="kw">import</span> Ed
+Ed.EdisonVersion = Ed.V2
+Ed.DistanceUnits = Ed.CM</pre>
+      <div class="note">
+        <h4>Setup block</h4>
+        <p>Every EdPy program starts with these three lines. You tell EdPy <strong>which robot model</strong> (V2) and <strong>which units</strong> to use (cm rather than steps). Copy-paste these into every program.</p>
+      </div>
+    </div>
+
+    <div class="annot">
+      <pre class="code-block"><span class="kw">def</span> <span class="fn">one_side</span>():
+    Ed.Drive(Ed.FORWARD, <span class="num">5</span>, <span class="num">20</span>)
+    Ed.Drive(Ed.SPIN_RIGHT, <span class="num">5</span>, <span class="num">90</span>)</pre>
+      <div class="note">
+        <h4>Function definition</h4>
+        <p>We <em>define</em> a re-usable block called <code>one_side</code> that drives forward 20cm, then spins right 90 degrees. Each <code>Ed.Drive()</code> call takes <strong>direction, speed (1-10), and distance</strong>.</p>
+      </div>
+    </div>
+
+    <div class="annot">
+      <pre class="code-block"><span class="kw">for</span> i <span class="kw">in</span> range(<span class="num">4</span>):
+    <span class="fn">one_side</span>()</pre>
+      <div class="note">
+        <h4>Repetition (for loop)</h4>
+        <p>A square has four sides, so we call <code>one_side()</code> four times using a <code>for</code> loop with <code>range(4)</code>. <strong>Without the loop</strong> we would write <code>one_side()</code> four separate times &mdash; this is why loops save effort.</p>
+      </div>
+    </div>
+
+    <div class="annot">
+      <pre class="code-block">Ed.PlayTone(Ed.NOTE_A_5, Ed.NOTE_SIXTEENTH)
+Ed.TimeWait(<span class="num">500</span>, Ed.TIME_MILLISECONDS)</pre>
+      <div class="note">
+        <h4>Finish flourish</h4>
+        <p><code>Ed.PlayTone()</code> plays a note. <code>NOTE_A_5</code> is the musical note A in octave 5. <code>NOTE_SIXTEENTH</code> is a short note. After that, <code>Ed.TimeWait(500, ...)</code> pauses half a second so the beep finishes clean.</p>
+      </div>
+    </div>
+
+  </article>
+
+  <h2>How to run this on your Edison</h2>
+  <ol>
+    <li>Open <a href="https://www.edpyapp.com/" target="_blank" rel="noopener">edpyapp.com</a> in your browser.</li>
+    <li>Paste the full program into the editor (left-hand panel).</li>
+    <li>Plug the Edison programming cable into your laptop&rsquo;s <strong>headphone jack</strong> and the other end into the robot.</li>
+    <li>Turn your laptop volume to <strong>maximum</strong> (EdPy uploads via audio).</li>
+    <li>Press the <strong>record</strong> button on the Edison, then click <em>Program Edison</em> in the browser.</li>
+    <li>Press the <strong>play</strong> button on the Edison to run the program.</li>
+  </ol>
+
+  <div class="callout code">
+    <strong>Common bug:</strong> if Edison doesn&rsquo;t move, check (1) laptop volume at max, (2) correct cable orientation, (3) batteries OK, (4) Edison in <em>record</em> mode (not off). Bug #1 is almost always the volume.
+  </div>
+
+  <h2>Challenge: extend this program</h2>
+  <ul>
+    <li><strong>Support tier:</strong> change <code>range(4)</code> to <code>range(3)</code>. What shape does Edison now drive? (Hint: it still turns 90 degrees each time.)</li>
+    <li><strong>Core tier:</strong> add a second function <code>spin_flourish()</code> that spins 360 degrees, then play it after the square is finished.</li>
+    <li><strong>Extension tier:</strong> make <code>one_side</code> take a parameter for side length: <code>def one_side(cm):</code>, then call <code>one_side(20)</code>, <code>one_side(15)</code>, <code>one_side(10)</code>, <code>one_side(5)</code> for a spiral.</li>
+  </ul>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>Year 8 Technology &middot; Term 2 2026 &middot; So You Think You Can Dance</strong></p>
+  <p>Arthur Phillip High School &middot; Ms Yunshu Gao</p>
+  <p>Aligned to <a href="https://educationstandards.nsw.edu.au/wps/portal/nesa/k-10/learning-areas/technologies/technology-mandatory-7-8-2023" target="_blank" rel="noopener">NSW NESA Technology Mandatory 7-8 Syllabus (2023)</a></p>
+</footer>
+</body>
+</html>

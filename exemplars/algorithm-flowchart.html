@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample algorithm flowchart &middot; Standard symbols &middot; Y8 Tech</title>
+<meta name="description" content="A sample algorithm flowchart exemplar for the Y8 Technology So You Think You Can Dance unit.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="../index.html" class="site-brand"><span class="emoji">&#129302;</span>Y8 Tech &middot; So You Think You Can Dance</a>
+    <nav class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="../term2.html">Term 2</a>
+      <a href="../assessment.html">Assessment</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span class="sep">&rsaquo;</span>
+  <a href="../term2.html">Term 2</a><span class="sep">&rsaquo;</span>
+  <span>Exemplar &middot; Algorithm flowchart</span>
+</nav>
+
+<main class="container">
+  <div class="callout info">
+    <strong>This is an exemplar.</strong> Use it as a layout reference for your own flowcharts in Lessons 2, 17, and for the Part A portfolio. Right-click and choose <em>View Page Source</em> to see how the HTML and CSS work.
+  </div>
+
+  <h1>Algorithm flowchart &mdash; &ldquo;Log in to Google Classroom&rdquo;</h1>
+  <p>This flowchart uses the <strong>four standard flowchart symbols</strong> you learned in Lesson 2:</p>
+
+  <div class="grid grid-4">
+    <div class="card">
+      <h3>Terminator</h3>
+      <p class="meta">Oval / rounded</p>
+      <p>Marks the <strong>start</strong> and <strong>end</strong> of the algorithm.</p>
+    </div>
+    <div class="card">
+      <h3>Process</h3>
+      <p class="meta">Rectangle</p>
+      <p>An <strong>action</strong> the computer (or user) takes.</p>
+    </div>
+    <div class="card">
+      <h3>Decision</h3>
+      <p class="meta">Diamond</p>
+      <p>A <strong>yes/no question</strong>. Two arrows out: one per answer.</p>
+    </div>
+    <div class="card">
+      <h3>Input / Output</h3>
+      <p class="meta">Parallelogram</p>
+      <p>Data going <strong>in</strong> (user typing) or <strong>out</strong> (screen showing a message).</p>
+    </div>
+  </div>
+
+  <h2>The flowchart</h2>
+
+  <div class="flowchart">
+    <div class="flow-shape terminator">START</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape process">Open browser</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape process">Go to classroom.google.com</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape io"><span>INPUT: email + password</span></div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape decision"><span class="label">Credentials correct?</span></div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape io"><span>OUTPUT: &ldquo;Welcome, Yunshu&rdquo;</span></div>
+    <div class="flow-arrow"></div>
+    <div class="flow-shape terminator">END</div>
+  </div>
+
+  <div class="callout code">
+    <strong>Bigger flowcharts</strong> use the decision diamond to <em>branch</em>. In this simplified example, if credentials are wrong, the arrow loops back to the input step. For your Part A portfolio, draw the &ldquo;wrong password&rdquo; branch explicitly.
+  </div>
+
+  <h2>Same algorithm in Structured English</h2>
+  <pre><code>BEGIN login
+    OPEN browser
+    GO TO classroom.google.com
+    INPUT email, password
+    IF credentials correct THEN
+        OUTPUT "Welcome, Yunshu"
+    ELSE
+        OUTPUT "Try again"
+    ENDIF
+END</code></pre>
+
+  <h2>Flowchart rules to remember</h2>
+  <ul>
+    <li>Every flowchart has exactly <strong>one START</strong> and at least one <strong>END</strong>.</li>
+    <li>Arrows go <strong>one direction only</strong>. Never have two arrows meet without a shape between them.</li>
+    <li>Every decision diamond has <strong>two</strong> arrows out (one for Yes, one for No) with labels on the arrows.</li>
+    <li>Every process rectangle starts with a <strong>verb</strong> (open, send, calculate, turn, print).</li>
+    <li>Keep each shape to <strong>one idea only</strong>. If it says &ldquo;and&rdquo;, split it into two shapes.</li>
+  </ul>
+
+  <div class="callout warn">
+    <strong>For your folio:</strong> draw your flowcharts on paper, take a clear photo (good light, no shadow), and paste into your folio doc. Or build them in <a href="https://www.canva.com/education/" target="_blank" rel="noopener">Canva</a> or <a href="https://draw.io" target="_blank" rel="noopener">draw.io</a>. Export as PNG or PDF.
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>Year 8 Technology &middot; Term 2 2026 &middot; So You Think You Can Dance</strong></p>
+  <p>Arthur Phillip High School &middot; Ms Yunshu Gao</p>
+  <p>Aligned to <a href="https://educationstandards.nsw.edu.au/wps/portal/nesa/k-10/learning-areas/technologies/technology-mandatory-7-8-2023" target="_blank" rel="noopener">NSW NESA Technology Mandatory 7-8 Syllabus (2023)</a></p>
+</footer>
+</body>
+</html>
